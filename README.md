@@ -91,5 +91,18 @@ distinction between "code" and "data."
 | `reset` | Set `ram` to `None` |
 | `IMPORT` | Load a library (library name must be in `ram`) |
 
-### Comments
-Enclosed in `#` markers:
+
+
+## Libraries
+
+ABL has a minimal core. Extra features come through libraries loaded with
+`IMPORT`. The library name must be in `ram` before calling `IMPORT`. ABL comes with 4 default libraries:
+
+| Library | File | Provides |
+|---------|------|----------|
+| `extras` | `libs/extras.py` | `app`, `jmpa`, `xchg`, `stk`, `swap`, `peek` |
+| `registers` | `libs/registers.py` | `getx`, `gety`, `ldx`, `ldy` (ramx/ramy access) |
+| `display` | `libs/display.py` | 40×20 character display via Tkinter (`vdata`, `pokevram`, `drawvram`, `DISPLAY`, etc.) |
+| `randoms` | `libs/randoms.py` | `rand`, `vrandct` (random number generation) |
+
+However, feel free to make yours!
