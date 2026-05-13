@@ -100,7 +100,7 @@ ABL has a minimal core. Extra features come through libraries loaded with
 
 | Library | File | Provides |
 |---------|------|----------|
-| `extras` | `libs/extras.py` | `app`, `jmpa`, `xchg`, `stk`, `swap`, `peek` |
+| `extras` | `libs/extras.py` | `app`, `xchg`, `stk`, `swap`, `peek` |
 | `registers` | `libs/registers.py` | `getx`, `gety`, `ldx`, `ldy` (ramx/ramy access) |
 | `display` | `libs/display.py` | 40×20 character display via Tkinter (`vdata`, `pokevram`, `drawvram`, `DISPLAY`, etc.) |
 | `randoms` | `libs/randoms.py` | `rand`, `vrandct` (random number generation) |
